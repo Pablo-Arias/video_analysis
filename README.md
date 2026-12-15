@@ -9,3 +9,7 @@ A wraper around cool python libraries to do face analysis.
 
 
 
+
+## License
+
+Released under the [MIT License](LICENSE).
